@@ -105,7 +105,7 @@
 <h2>🚀 Como executar</h2>
 
 <pre>
-git clone &lt;url-do-seu-repositorio&gt;
+git clone https://github.com/leandrosalvan/mario-kart-js.git
 cd mario-kart-js
 npm start
 </pre>
