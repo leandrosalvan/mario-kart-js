@@ -116,9 +116,10 @@ Requer Node.js 18 ou superior.
 
 <ol>
   <li>Defini os 6 personagens como objetos (<code>NOME</code>, <code>VELOCIDADE</code>, <code>MANOBRABILIDADE</code>, <code>PODER</code>).</li>
-  <li>A cada execução, dois personagens diferentes são sorteados para a corrida.</li>
+  <li>Antes da largada, você escolhe seu personagem e o adversário é sorteado entre os outros cinco.</li>
+  <li>A rolagem é manual: aperte ENTER para rolar o dado de cada personagem.</li>
   <li><code>rollDice()</code> simula o dado de 6 lados e <code>getRandomBlock()</code> sorteia RETA, CURVA ou CONFRONTO.</li>
-  <li><code>playRaceEngine()</code> roda as 5 rodadas: em RETA e CURVA, vence quem tiver o maior (dado + atributo) e ganha 1 ponto; em CONFRONTO, quem perder perde 1 ponto.</li>
+  <li><code>playRaceEngine()</code> roda as 5 rodadas: em RETA e CURVA, vence quem tiver o maior (dado + atributo) e ganha 1 ponto; em CONFRONTO, quem vencer lança uma arma no perdedor.</li>
   <li>A pontuação nunca fica negativa e empates não alteram o placar.</li>
   <li><code>declareWinner()</code> mostra o placar final e o vencedor (ou empate).</li>
 </ol>
@@ -126,7 +127,9 @@ Requer Node.js 18 ou superior.
 <h3>✨ Melhorias em relação ao enunciado</h3>
 
 <ul>
-  <li>Personagens sorteados entre os 6 disponíveis, em vez de fixos.</li>
+  <li>Escolha do personagem entre os 6 disponíveis, com adversário sorteado.</li>
   <li>Logs detalhados de cada rolagem (dado + atributo).</li>
   <li>Tratamento explícito de empates e de confrontos sem pontos a perder.</li>
+  <li>No início do confronto, antes dos dados, é sorteada uma arma: casco (tira 1 ponto) ou bomba (tira 2 pontos).</li>
+  <li>O vencedor do confronto tem 50% de chance de ganhar um turbo (+1 ponto).</li>
 </ul>
